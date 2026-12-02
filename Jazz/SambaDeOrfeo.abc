@@ -1,0 +1,17 @@
+X: 1
+T: Samba De Orfeo
+M: 4/4
+L: 1/8
+K: C
+Q: 1/4=160
+V: 4 clef=treble
+C: Luiz Bonfa, Antonie Maria
+%%measurebox true
+%%setbarnb 1
+"A" z2 CE z G2 B- [|:  "CMaj7" B8 | "CMaj7" A3 G z E2 (B, | "CMaj7" B,8) | "CMaj7" z2 CE z G2 (B  |
+"CMaj7" B) B2 B B B2 (B  | "CMaj7" B2) AG  "A7" z E (G | "D-7" G8) | "D-7" z2 DF z A2 (c | "D-7" c8) |
+"D-7" A4 F E2 (D | "D-7" D8) | "D-7" z2 z F A c2 B | "G7" B) B2 G B B2 G |
+[1 B3 G B G2 (E | "Bb7#11" E8) | "G7" z2 "Break" CE z G2 B- :|] 
+[2 "G7" B3 G e d2 c- | "C6" c8 !fine!  |] 
+"B" z4 c "N.C." B2 _B- | "G-7" _B8 | "C7" z E F2 G2 A- | "FMaj7" A8|  "FMaj7" z4 A A2 _A-  | 
+"F-7" _A8 | "Bb7" z2 y y _Ac z y y =B y y G- | "EbMaj7" G8 y "Break" y y |]   z2 y CE y z G2 B-!D.C.! |
