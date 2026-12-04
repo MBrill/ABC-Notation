@@ -1,0 +1,25 @@
+X: 1
+T: We Wish You A Merry Christmas
+M: 3/4
+L: 1/4
+K: F
+Q: 1/4=140
+V: 4 clef=treble
+C: English Traditional
+%%measurebox true
+%%setbarnb 1
+P:A
+C [| "F" F F/2G/2 F/2E/2 | "Bb" D D D | "G-7" G G/2A/2 G/2F/2 | "C" E C C |
+w: We | wish you a mer-ry | Christ-mas, we | wish you a merr-ry | Chrst-mas, we                                     <
+"F" A A/2B/2 A/2G/2 | "D-" F D"F"C/2C/2 | "G-" D G "C7" E | "F" F2 C |
+w: wish you a mer-ry | Christ-mas and a | hap-py New | Year. Good |
+P:B
+"F" F F F | "C7" E2 E | "G7" F E D | "C7" C2 G |
+w: tid-ings we | bring to | you and your | kin; good |
+"F" A G F | "F" c C C/2C/2 | "G-" D G "C7" E | "F" F2  C |
+w: tin-ings for | Christ-mas and a | hap-py New Year. We |
+P:A
+"F" F F/2G/2 F/2E/2 | "Bb" D D D | "G-7" G G/2A/2 G/2F/2 | "C" E C C |
+w: wish you a mer-ry | Christ-mas, we | wish you a merr-ry | Chrst-mas, we
+"F" A A/2B/2 A/2G/2 | "D-" F D"F"C/2C/2 | "G-" D G "C7" E | "F" F3 |]
+w: wish you a mer-ry | Christ-mas and a | hap-py New | Year. 
