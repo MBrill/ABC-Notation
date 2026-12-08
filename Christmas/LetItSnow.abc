@@ -15,6 +15,7 @@ CC[| "F" cc B2 "C7" A2 G2| "F" F2 C4 C3/2C/2 | "F" G3 F "G7" G3 F | "C7" E2 C4 "
 "G-7"  dd c2 "D7" B2 A2 | "G-7" G6 "G7" e3/2d/2 | "C7" c2 c3/2B/2 A2 A3/2G/2 | "F" F6 E3/2F/2 ||
 P:B
 "C7" G3/2A/2 G2 E2 c2 |"C7" G6 "A7" E3/2G/2 | "D-7" F2 F3/2E/2 "G7" D2 C3/2D/2 |"C7" E6 E3/2F/2 |
-"D-7" F2 F3/2E/2 "G7" D2 C3/2D/2 |"C7" E6 E3/2F/2 | "G2 A3/2G/2 E2 c2 "FFFF "F9"(3F_G=G C2 |"F-7"F6 "Bb9"_G=G|
-"E6b" E2 e2 "AbMaj7" dcBA | "F-7" GG "Bb7"G6 | "E6b" E2  c2 "Eb79" BAGF |"AbMaj7" E6-E "Db9"D |
-"C-7"E2 DE "C-Maj7"F2 EF |"A-7b5"(3GBc "D7"d2 (3dec |"F-7"B2E4"Bb7"F2|"Eb6"E8 |]
+"C7" G2 A3/2G/2 E2 c2 |"C7" G8 | "D7" c3/2=B/2A2 "G7" B2 A3/2B/2 | "C7" c6 C2 ||
+P:A
+"F" cc B2 "C7" A2 G2| "F" F2 C4 C3/2C/2 | "F" G3 F "G7" G3 F | "C7" E2 C4 "D7" DD |
+"G-7"  dd c2 "D7" B2 A2 | "G-7" G6 "G7" e3/2d/2 | "C7" c2 c3/2B/2 A2 A3/2G/2 | "F" F6 CC |]

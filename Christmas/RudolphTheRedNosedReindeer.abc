@@ -1,0 +1,19 @@
+X: 1
+T: Rudoph, The Red-Nosed Reindeer
+M: 4/4
+L: 1/8
+K: C
+Q: 1/4=130
+V: 4 clef=treble
+C: D. Marks
+%%measurebox true
+%%setbarnb 1
+"Intro"AB [| "FMaj7" c A2 F "E-7" B G2 E| "D-7"A F2 D "CMaj7"A G3 | "FMaj7"z cAF "E-7"B G3 | "D-77" z AFD "CMaj7"A G3 |
+"A-7" E2 E2 "E7" E2 E2 | "-7" A6 AB | "C" c2 c2 "D7" c B2 A | "G7" !fermata!G8 |]
+"A"[| "C" G A2 G E2 c2 | "C" A2 G4 z2 | "C" GAGA G2 "D7" c2 | "G7" B4 z4 |
+"G7" F G2 F D2 B2 | "G7" A2 G4 z2 [|1. "G7" GAGA G2 A2 | "C" E6 z2 :|]
+[2. "G7" GAGA G2 d2 | "C6" c6 z2 |] y y y y y y y y y | y y y y y |
+"B"[|: "FMaj" A2 A2 c2 A2 | "C" G2 E2 G2 z2 | "G7" F2 A2 G2 F2 | "C" E4 "C7" z4 |
+"G7" D G3 z2 GA | "E7" B2 B2 B4 | "D-7" c2 c2 B2 A2 | "G7" G2 F(DD2)  
+"C" G A2 G E2 c2 | "C" A2 G4 z2 | "C" GAGA G2 "D7" c2 | "G7" B4 z4 |
+"G7" F G2 F D2 B2 | "G7"A2 G4 z2 | "G7" GAGA G2 d2| "C6"  c6 z2 :|]
