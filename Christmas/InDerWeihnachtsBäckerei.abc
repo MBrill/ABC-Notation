@@ -8,11 +8,11 @@ V: 4 clef=treble
 C: Rolf Zuckowski
 %%measurebox true
 %%setbarnb 1
-"A"G3/4F/4 [|: "C" E E "G7" D D | "A-7" C2 z D3/4E/4 | "F" F F "C" E E | "G6" D2 z "G7" D3/4E/4 |
+G3/4F/4 [|: "C" E E "G7" D D | "A-7" C2 z D3/4E/4 | "F" F F "C" E E | "G6" D2 z "G7" D3/4E/4 |
 "D-7" F F "G7" G D3/4E/4 | "D-7" F F "G7" G G3/4F/4 | "C" E E "G7" G G  | "D-7" D D "G7" G G3/4F/4 |
 "C" E E "G7" D D | "A-7" C z "F" A3/2 F/2 | "C"E E "G7" D D  |"C"C z  z2 :|
-|:"B C" E E E E | "" E F G E | "D-7" F F F F  | "D-7" F G A F| 
+|: "C" E E E E | "" E F G E | "D-7" F F F F  | "D-7" F G A F| 
 "G7" G G A G | "G7"B/2 z/2 z z G  | [1"C" C z z2 | "C" z G, A, B, :| [2 "C" c z z2  ||
-"A" z "G7" G3/4F/4 | "C" E E "G7" D D | "A-7" C2 z D3/4E/4 "FMaj7" F F "C" E E | "G6" D2 z "G7" D3/4E/4 | 
+z "G7" G3/4F/4 | "C" E E "G7" D D | "A-7" C2 z D3/4E/4 "FMaj7" F F "C" E E | "G6" D2 z "G7" D3/4E/4 | 
 "D-7" F F "G7" G D3/4E/4 | "D-7" F F "G7" G G3/4F/4 | "C" E E "G7" G G  | "D-7" D D "G7" G G3/4F/4 | 
 "C" E E "G7" D D | "A-7" C z "F" A3/2 F/2 |  "C"E E "G7" D D  |"C"C z  z2 |]

@@ -9,11 +9,11 @@ C: English Traditional
 %%measurebox true
 %%setbarnb 1
 P:A
-C [| "F" F F/2G/2 F/2E/2 | "Bb" D D D | "G-7" G G/2A/2 G/2F/2 | "C" E C C |
+C [| "F" F F/2G/2 F/2E/2 | "BbMaj7" D D D | "G-7" G G/2A/2 G/2F/2 | "C" E C C |
 "F" A A/2B/2 A/2G/2 | "D-" F D"F"C/2C/2 | "G-" D G "C7" E | "F" F2 C |
 P:B
-"F" F F F | "C7" E2 E | "G7" F E D | "C7" C2 G |
+"F" F F F | "C7" E2 E | "G7" G F D | "C7" C2 G |
 "F" A G F | "F" c C C/2C/2 | "G-" D G "C7" E | "F" F2  C |
 P:A
-"F" F F/2G/2 F/2E/2 | "Bb" D D D | "G-7" G G/2A/2 G/2F/2 | "C" E C C |
+"F" F F/2G/2 F/2E/2 | "BbMaj7" D D D | "G-7" G G/2A/2 G/2F/2 | "C" E C C |
 "F" A A/2B/2 A/2G/2 | "D-" F D"F"C/2C/2 | "G-" D G "C7" E | "F" F3 |]
