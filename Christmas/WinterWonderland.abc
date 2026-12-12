@@ -1,0 +1,19 @@
+X: 1
+T: Winter Wonderland
+M: 4/4
+L: 1/8
+K: C
+Q: 1/4=116
+V: 4 clef=treble
+C: Dick Smith, Felix Bernard
+%%measurebox true
+%%setbarnb 1
+P:A
+GG |:"C" G6 GG | "C" E2 G4 GG | "G7" G6 GG | "G7" F2 G4 z G |
+"G7" BBBA-A3 A | "G7" GGGF-F4 | "D7" EEEE "G7" DDDD | [1 "C" C6 GG :|
+[2 "C" !fine!C6 z2 || xxxxxxxxxxxx xxx|
+P:B
+"EMaj7"B,B,^GG "B7" ^CCAA | "EMaj7" ^G2 E6 | "EMaj7" B,B,^GG "B7" ^CCAA |
+"EMaj7" ^G4 z2  E2 | "G" DDBB "D7" EEcc | "G" B2 G4 G2 | "A7" BBEE "D7" AADD | "G7" G6 !D.C.! z2|| 
+P: Ending
+"D7" EEEE "G7" GGGG | "CMaj7" !fermata!c8 ||
