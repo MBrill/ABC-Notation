@@ -1,0 +1,14 @@
+X: 1
+T: O du Fröhliche, o du selige
+M: 4/4
+L: 1/4
+K: C
+Q: 1/4=100
+V: 4 clef=treble
+C: Sizilianische Volksweise
+%%measurebox true
+%%setbarnb 1
+[| "C" G2 "F" A2 | "C" "C" G3/2 F/2 E "G7"F | "C" G2 "F" A2  | "C" G3/2 F/2 E "F" F |
+"C" G2 "G" G2 | "D" A2 "G"B "C" c | "G" B2 "D" A2 | "G" G3 z |
+|: "G" D3/2 E/2 D E | "G" F3/2 G/2 F2 | "C" E3/2 F/2 E F | "C" G3/2 A/2 G2 |
+"C" c B "F" A "C" G | "F" cA"C"G"F"F | "C" E2 "G"D2 | "C" C3 :|]
