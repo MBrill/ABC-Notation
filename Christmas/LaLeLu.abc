@@ -1,0 +1,24 @@
+X: 1
+T: La-le-lu
+M: 4/4
+L: 1/8
+K: G
+Q: 1/4=110
+V: 4 clef=treble
+C: Heino Gaze
+%%measurebox true
+%%setbarnb 1
+P:A
+|| "G" D4 G4 | "G" B4 A3/2G/2 F3/2E/2 | "D7"D4 A4 | "D" c4 B3/2A/2 F3/2E/2 |
+w: La-le-lu, nur der Mann im Mond schaut zu, wenn die klei-nen
+"G" D4 "G7" d4 | "C" d2 c2 z4 | "G" B4 "A7" A2 G2 | "D" A4 "D7" z4 |
+w: Bab-ys schla-fen.  _Drum schlauf auch du.
+"G" D4 G4 | "G" B4 A3/2G/2 F3/2E/2 | "D7"D4 A4 | "D" c4 B3/2A/2 F3/2E/2 |
+w: La-le-lu, vor dem Bett-chen stehn zwei Schu und die sind ge-
+"G" D4 "G7" d4 | "C" d2 c2 z4 | "G" B4 "D7" F2  A2 | "G6" G4 "(G7)" !fine!z4 ||
+w: nau-so mü-de, gehn jetzt zur Ruh.
+P: B
+||"A-7" e4 "D7" AB c2 | "G6" d2 d6 | "D7"c4 FG A2 | "G6"B8 |
+w: Dann kommt auch der Sand-mann, leis tritt er ins Haus,
+"A-7" c4 "D7"FG A2 | "G6"B2 B6 | "A7"B2 B2 G2 B2 | "D6" A8!D.C.!yy||
+w: Such aus sein-nen Träu-men dir den schön-sten aus.
