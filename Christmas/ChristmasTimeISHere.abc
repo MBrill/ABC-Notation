@@ -1,0 +1,19 @@
+X: 1
+T: Christmas Time Is Here
+M: 3/4
+L: 1/8
+K: F
+R: Ballad
+V: 4 clef=treble
+C: JLee Mendelson, Vince Guaraldi
+%%measurebox true
+%%setbarnb 1
+P:A
+[|: "FMaj7" ec c3 A| "Eb7#11" A6 | "FMaj7" ec c3 A | "Eb7#11" A6 |
+"B-7b5" AF F3 E | "A-7" GE E3 _E| "G-7" DF D2 F2  | "FMaj7" G6 :||
+P:B
+ "DbMaj7" c_A A3 c | "Gb7#11" c6| "DbMaj7" c_A A3 c | "Gb7#11" c6 |
+"A-7" c=A A3 c | "D79" cA A3 B  |  "G-7" BG G A | "C6" A6 |
+P:A
+ "FMaj7" ec c3 A| "Eb7#11" A6 | "FMaj7" ec c3 A | "Eb7#11" A6 |
+"B-7b5" AF F3 E | "A-7" GE E3 _E| "G-7" DF D2 F2  | "FMaj7" G6 |]
