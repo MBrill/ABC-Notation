@@ -4,15 +4,15 @@ M: 4/4
 L: 1/8
 K: C
 R: Latin
-Q: 1/4=140
+Q: 1/4=116
 V: 4 clef=treble
 C: Jose Feliciano
 %%measurebox true
 %%setbarnb 1
 P:A
-z G c2 Bc||: "D-7"A4 z4 | "G7" z2 z A d2 cA | "CMaj7" G4 z2 | "CMaj7" z2 z G c2 Bc |
-"D-7" A4 F A2 A | "G7" GGGG F2 FE-| "CMaj7" E2 z2 z4 | [1 "N.C." z2 z G c2 Bc :| [2 "N.C." z eee e2 dc ||
+z G c2 Bc||: "D-7"A8 | "G7" z2 z A d2 cA | "CMaj7" G8 | "CMaj7" z2 z G c2 Bc |
+"D-7" A3 F A2 A G- | "G7" GGGG F2 FE-| "CMaj7" E8 | [1 !fine! z2 z "N.C."G c2 Bc :| [2 "N.C." z eee e2 dc ||
 P:B
-||:"D-7" c3 AA c3 | "G7" d d3 d2 cB | "A-7" A3 G^F G3 | "CMaj7" z eee e2 dc |
-"D-7" c3 A A2 dc | "G7" B B3 c d3  | [1 "CMaj7" de/2d/2 c6 | z "N.C."eee e2 dc :| 
-[2 "CMaj7" de/2d/2 c6 | !D.C.!z2 z  G c2 Bc||
+||:"D-7" c2 A2 A c | "G7" z ddd d2 cA| "CMaj7" A2 G2 ^F G2 | "CMaj7" z eee e d2 c|
+"D-7" c2 A2 AAdc | "G7" B B3 c2 d2  | [1 "CMaj7" (3ded c6 | z "N.C."eee e2 dc :|
+[2  (3ded c6 | "N.C." z2 z G c2 Bc !D.C.! y ||
