@@ -6,10 +6,10 @@
      DIV=11,
      abstractoff,
      numbers=noenddot,
-     BCOR=15mm]{scrartcl}
-     % Keine Kopfzeile
-%\usepackage{scrlayer-scrpage}
-%\clearpairofpagestyles
+     BCOR=15mm]{scrreprt}
+     % Keine Seitenzahlen, auch nicht bei Beginn eines Kapitels
+\cleardoublepage
+\renewcommand*\chapterpagestyle{empty}
 % Einstellungen, angelehnt an das setup.tex für die Lehrveranstaltungen
 % Wichtig: hier ist die Umgebung für eine Titelseite und die Liedtexte enthalten!
 \input{songsetup}
@@ -39,156 +39,37 @@
 \tableofcontents
 \pagebreak
 \pagenumbering{arabic}
+% Modernes
+\thispagestyle{empty}
+\chapter{Modernes}
+Hier finden wir moderne Titel. Dort wo es angepasst ist sind die Changes jazzig interpretiert.
+Meist kann man Stücke ternär spielen. Es gibt meis auch eine Version in IReal Pro.
 %
+\pagebreak
+% Jingle Bells
+\input{\songPath/jinglebells.tex}
+% Feliz Navidad
+\input{\songPath/feliznavidad}
+
+% In der Weihnachtsbäckerei
+\input{\songPath/weihnachtsbaeckerei}
+
+% Christmas Time is Here
+\input{\songPath/christmastimeishere}
+% Winter Wonderland
+\input{\songPath/winterwonderland}
 %
+% Traditionelle Weihnachtslieder
+\thispagestyle{empty}
+\chapter{Traditionelle Weihnachtslieder}
+
+Hier finden wir traditionelle Lieder. Dabei wurden einige davon transponiert,
+damit wir sie besser singen können. Bei den Noten existieren auch die Original-Tonarten.
+Mit ABC können wir die Tonarten sehr leicht ändern!
 %
-\section{Feliz Navidad}
-
-Form: AABB
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=A]
-
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad
-Próspero año y felicidad
-
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad
-Próspero año y felicidad
-
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=B]
-
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-From the bottom of my heart
-
-
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-From the bottom of my heart
-
-\end{Verbatim}
-\includepdf{\sheetPath/FelizNavidad.pdf}
-%
-\section{In der Weihnachtsbäckerei}
-
-Form: Refrain - Vers
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=Refrain]
-
-||: In der Weihnachtsbäckerei, gibt es manche Leckerei.
-      Zwischen Mehl und Milch macht so manchter Knilch
-        eine riesengroße Kleckerei.
-     In der Weihnachtsbäckerei, in der Weihnachtsbäckerei. :||
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=Vers]
-1.
-Wo ist das Rezept geblieben, von den Plätzchen, die wir lieben?
-Wer hat das Rezept – verschleppt?
-Na, dann müssen wir es packen, einfach frei nach Schnauze backen,
-Schmeißt den Ofen an - und ran!
-
-2.
-Brauchen wir nicht Schokoladen, Honig, Nüsse und Suckade?
-Und ein bißchen Zimt? – Das stimmt!
-Butter, Mehl und Milch verrühren, zwischendurch einmal probieren,
-und dann kommt das Ei. Vorbei!
-
-3.
-Bitte mal zur Seite treten, denn wir brauchen Platz zum Kneten.
-Sind die Finger rein? – Du Schwein!
-Sind die Plätzchen, die wir stechen, erst mal auf dem Ofenblechen,
-warten wir gespannt! Vorbrannt!
-\end{Verbatim}
-\includepdf{\sheetPath/InDerWeihnachtsbaeckerei.pdf}
-
-%
-\section{Christmas Time Is Here}
-Form: AABA
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=A]
-Christmas time is here, happiness and cheer.
-Fun for all that childen call
-Their favorite time of year.
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=A]
-Snowflakes in the air, carols every where.
-Olden times and ancient rhymes
-of love and reams to share.
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=B]
-Sleighbells in the air, beauty every where.
-Youltide by the fireside and joyful memories there.
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=A]
-Christmas time is here, we’ll drawing near.
-Oh that we could always see
-Such spirit through the year.
-\end{Verbatim}
-\includepdf{\sheetPath/ChristmasTimeIsHere.pdf}
-%
-\section{Winter Wonderland}
-Form: AABA
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=A]
-Sleigh bells ring, are you listening?
-In the lane, snow is glistening
-A beautiful sight, we're happy tonight
-Walking in a winter wonderland
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=A]
-Gone away is the bluebird
-Here to stay is a new bird
-He sings a love song as we go along
-Walking in a winter wonderland.
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=B]
-
-In the meadow, we can build a snowman
-And pretend that he is Parson Brown
-He'll say, "Are you married?" We'll say, "No, man
-But you can do the job when you're in town".
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=A]
-Later on, we'll conspire
-As we dream by the fire.
-To face unafraid the plans that we've made,
-Walking in a winter wonderland.
-\end{Verbatim}
-
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=Ending]
-Walking in a winter wondlerland!
-\end{Verbatim}
-\includepdf{\sheetPath/WinterWonderland.pdf}
-%
-\section{Alle Jahre wieder}
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=1.]
-Alle Jahre wieder
-kommt das Christuskind
-auf die Erde nieder
-wo wir Menschen sind.
-\end{Verbatim}
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=2.]
-Kehrt mit seinem Segen
-ein in jedes Haus
-geht auf allen Wegen
-Mit uns ein und aus.
-\end{Verbatim}
-\begin{Verbatim}[fontsize=\large,fontfamily=helvetica,fontseries=b,frame=lines,label=3.]
-Seht auch mir zur Seite
-Still und unerkannt
-Das es true mich leite
-An der lieben Hand
-\end{Verbatim}
-\includepdf{\sheetPath/AlleJahreWiederTransposed.pdf}
-
+\pagebreak
+% Alle Jahre wieder
+\input{\songPath/allejahrewieder}
+% Gloria - Haben Engel wir vernommen (zwei Texte deutsch/englisch)
+\input{\songPath/habenengelwirvernommen}
 \end{document}

@@ -8,13 +8,13 @@ V: 4 clef=treble
 C: Johnny Marks
 %%measurebox true
 %%setbarnb 1
-P: Intro
 [| "C" c8 | "A-7" A8 | "D-7" A8  | "G7" B8 ||
 P:A
-|: "C" GG G2 A2 A2 | "C" G2 G2 A2 AA | "G7" B2 A2 F2 D2 | "G7" B,4 z4 |
-"G7" AA A2 B2 B2 | "G7" A2 !coda!A2 B2 BB | "G7alt" G2 ^G2 A2 B,2 | "C" C4 "C7" z4 |
+|: "C" GG G2 A2 A2 | "C" G2 GA-A2 GG | "G7" B2 A2 F2 DB,- | "G7" B,8 |
+"G7" AA A2 B2 B2 | "G7" A2 AB-B2 AA |[1 "G7alt" G2 ^G2 A2 F2 | "C" E8 :|[2 G2 ^G2 A2 B,2 | C8 ||
 P:B
-"F"A2 ^G2 A2 ^G2 | "F"A2 C2 F2 A2 | "CMaj7" B2 G2-GEGB- | "CMaj7" B3 "D7"z4 |
-"A-7" c2 B2 "E7" c2 B2 | "A-7" c2 A2 B2 c2 | "D7"d3 "N.C."c B2 A2 | "G7"G2 F2 E2 D2 !D.C.!:|
-P:Ending
-!coda! "G" A2 A B-B2 AA | "G" G4 ^G4 | A4 B4 | "C6"c8 |]
+"F"A2 ^G2 A2 ^G2 | "F"A2 C2 F2 A2 | "E-7" B2 G2 E2 G2 | "E-7" B4 z4 |
+"A-7" c2 B2 "E7" c2 B2 | "A-7" c2 A2 B2 c2 | "D7"d3 "N.C."c B2 A2 | "G7"G2 FE-E2 D2|
+P:A
+"C" GG G2 A2 A2 | "C" G2 GA-A2 GG | "G7" B2 A2 F2 DB,- | "G7" B,8 |
+"G7" AA A2 B2 B2 | "G7" A2 AB-B2 AA | "G7alt" G2 ^G2 A2 B,2 | "C" C8 |]
