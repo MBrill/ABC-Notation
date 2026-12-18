@@ -11,9 +11,9 @@ C: Felix Bernard, Richard Smith
 P:A
 GG |:"C6" G6 GG | "C6" E2 G4 GG | "G7" G6 GG | "G7" F2 G4 z G |
 "G7" BBBA-A3 A | "G7" GGGF-F4 | "D7" EEEE "G7" DDDD | [1 "C6" C6 GG :|
-[2 "C6" !fine!C6 z2 || xxxxxxxxxxxx xxx|
+[2 "C6" !fine!C6 z2 |] xxxxxxxxxxxx xxx |
 P:B
 "EMaj7"B,B,^GG "B7" ^CCAA | "EMaj7" ^G2 E6 | "EMaj7" B,B,^GG "B7" ^CCAA |
-"EMaj7" ^G4 z2  E2 | "GMaj7" DDBB "D7" EEcc | "GMaj7" B2 G4 G2 | "A7" BBEE "D7" AADD | "GMaj7" G6 !D.C.! "G7" z2|| 
+"EMaj7" ^G4 z2  E2 | "GMaj7" DDBB "D7" EEcc | "GMaj7" B2 G4 G2 | "A7" BBEE "D7" AADD | "GMaj7" G6 !D.C.! "G7" z2|]
 P: Ending
-"D7" EEEE "G7" GGGG | "CMaj7" !fermata!c8 ||
+"D7" EEEE "G7" GGGG | "CMaj7" !fermata!c8 |]
