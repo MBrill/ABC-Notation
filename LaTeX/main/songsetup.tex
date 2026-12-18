@@ -1,0 +1,80 @@
+% ---------------------------------------------------------------------
+% Vorlage
+% Voraussetzung: spezifische Variable wie \imagePath
+% ---------------------------------------------------------------------
+\typeout{Einstellung für Liederbücher}
+\typeout{     (C) Manfred Brill}
+\typeout{     Version 1.05 Dezember 2026}
+\typeout{     PDF-Support für LaTeX-Grafiken}
+\usepackage{mbPDF}
+\usepackage{pdfpages}
+% Hack für Warnings in KomaScript
+\usepackage{scrhack} % suppresses \foat@addtolist warning
+\usepackage{textcomp}
+% Array-Paket für mehr Kontrolle der Tabellen
+\usepackage{array}
+% ifthen für Ein- und Ausblenden der Lösungen.
+\usepackage{ifthen}
+% verbatim-Paket
+\usepackage{fancyvrb}
+% Alphabetischer Index
+\usepackage{imakeidx}
+\makeindex[title=Index,columns=2,options=-s myGerman, intoc=true]
+% Kopf- und Fusszeilen mit KoMaScript
+\usepackage[automark, headsepline]{scrlayer-scrpage}
+%
+%\pagestyle{scrheadings}
+%\clearscrheadfoot
+% Kopfzeile definieren
+%\ihead{\headmark}
+%\ohead[]{\pagemark}
+%\chead{}
+%\pagestyle{scrheadings}
+% Farben
+\input{colors}
+%
+\raggedbottom
+\setlength{\parskip}{2.0ex}
+\setlength{\parindent}{0.0cm}
+% Verhindert Schusterjungen und Hurenkinder
+\clubpenalty = 10000
+\widowpenalty = 10000
+\displaywidowpenalty = 10000
+%
+% Keine Nummerierung in den Überschriften
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{2}
+% Abstände zwischen Caption und Bild/Tabelle
+\setlength\abovecaptionskip          {0.4em}
+\setlength\belowcaptionskip          {0.2em}
+% Literatur-Stil
+\bibliographystyle{geralpha}
+% Font und Fettdruck für Tabelle/Abbildung (neu, jetzt mit komascript!
+% MB, 28/07/2017
+\addtokomafont{caption}{\small}
+\setkomafont{captionlabel}{\bfseries}
+% Einstellung für Gliederungsüberschriften mit KoMaScript
+\RedeclareSectionCommands[
+  beforeskip=-.5\baselineskip,
+  afterskip=.25\baselineskip
+]{section,subsection,subsubsection}
+%
+% Pfad für Bilder
+% Verzeichnis für  Bilder
+\newcommand{\imagePath}{../images}
+% Pfad für Notenblätter im PDF-Format
+\newcommand{\sheetPath}{../PDF}
+% Default-Titelbild
+\newcommand{\titleImage}{\imagePath/cover}
+%
+% Umgebung für einen Liedtext
+% Das Argument ist der Text
+%
+%\newenvironment{\liedtext}{%
+% Linksbündig
+%{%
+%\begin{flushleft}%
+%}%
+%{%
+%\end{flushleft}%
+%}
