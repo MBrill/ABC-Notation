@@ -4,7 +4,7 @@ M: 6/8
 L: 1/8
 K: C
 V: 4 clef=treble
-C: Vokslied
+C: Volkslied
 %%measurebox true
 %%setbarnb 1
 [| "C" E3/2E/2E EDE | "G"G3-D2 z  | "G" D3/2D/2D DCD  | "C" E3-E2 z |

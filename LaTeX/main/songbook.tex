@@ -41,9 +41,27 @@
 \pagenumbering{arabic}
 % Modernes
 \thispagestyle{empty}
-\chapter{Modernes}
-Hier finden wir moderne Titel. Dort wo es angepasst ist sind die Changes jazzig interpretiert.
-Meist kann man Stücke ternär spielen. Es gibt für viele eine Version in IReal Pro.
+\chapter{Moderne Stücke}
+Bei einigen Stücken gibt es deutsche und englische Texte. Die Tonarten
+sind teilweise verändert. Dabei ist das Ziel, dass die Songs mit einer Altstimme
+gut singbar sind.
+
+\section{ABC-Notation und PDF}
+Die Sheets findet man in einer \text{abc}-Datei. Dieser Text
+wird in die Seite \text{ABSJS-Editor} kopiert. Dort kann man das Sheet
+verändern und am Ende in eine PDF-Datei drucken.
+%
+\section{Transpositionen}
+Die Originaltonart findet man in den dazugehörigen abc-Dateien. Die Transpositionen
+werden im Editor erzeugt und daraus eine PDF-Datei erzeugt.
+
+\begin{tabular}[l|l|l}\hline
+Titel&Tonart&Originaltonart\\\hline
+Feliz Navidad&G&C\\
+Christmas Time is Here Again&Bb&F\\
+Rudolph the red-nosed reindeer&C&Bb\\
+Happy XMas&G&Eb\\\hline
+\end{tabular}
 %
 \pagebreak
 % Jingle Bells
@@ -72,16 +90,24 @@ Meist kann man Stücke ternär spielen. Es gibt für viele eine Version in IReal Pr
 % Traditionelle Weihnachtslieder
 \thispagestyle{empty}
 \chapter{Traditionelle Weihnachtslieder}
-
-Hier finden wir traditionelle Lieder. Dabei wurden einige davon transponiert,
-damit wir sie besser singen können. Bei den Noten existieren auch die Original-Tonarten.
-Mit ABC können wir die Tonarten sehr leicht ändern!
 %
+\section{Transpositionen}
+Auch hier finden wir eine Reihe von Liedern mit veränderter Tonartenfür die
+bessere Singbarkeit mit einer Altstimme.
+
+\begin{tabular}[l|l|l}\hline
+Titel&Tonart&Originaltonart\\\hline
+Alle Jahre wieder&C&Ab\\
+Hört der Engel helle Lieder&C&Bb\\
+Oh du Fröhliche&C&Bb\\\hline
+\end{tabular}
 \pagebreak
 % Alle Jahre wieder
 \input{\songPath/allejahrewieder}
 % Ihr Kinderlein kommet
 \input{\songPath/ihrkinderleinkommet}
+% Süßer die Glocken nie klingen
+\input{\songPath/suesserdieglockennieklingen}
 % Hört der Engel helle Lieder (zwei Texte deutsch/englisch)
 \input{\songPath/hoertderengelhellelieder}
 % Oh du Fröhliche
