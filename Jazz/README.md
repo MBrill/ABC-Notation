@@ -1,5 +1,5 @@
 # ABC-Notation
-abc-Dateien mit tradiotionellen und moderneren Weihnachtsliedern. Erstellt mit 
+abc-Dateien mit moderneren Weihnachtsliedern. Erstellt mit 
 mit dem [abcjs-Editor](https://editor.drawthedots.com/). Es gibt weitere Online-Editoren,
 die alls auf der Javascript-Llibary abcjs basieren. Mehr zur ABC-Notation findet
 man auf [abcnotation.com](https://abcnotation.com).
