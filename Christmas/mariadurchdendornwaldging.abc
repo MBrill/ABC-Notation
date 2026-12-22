@@ -1,0 +1,12 @@
+X: 1
+T: Maria durch den Dornwald ging
+M: 4/4
+L: 1/4
+K: Bb
+V: 4 clef=treble
+C: Schweden, 19. Jahrhundert
+%%measurebox true
+%%setbarnb 1
+D [| "G-" G3/2 A/2 B d  | "G-" B  "D" A/2G/2 D2| "G-7" B B/2B/2 "C" c2 | "D" d2 z B/2c/2 | 
+"Bb" d3/2c/2 d "F" e/2d/2| "F" c3/2 B/2 c "Bb" d/2c/2 | "G-"B3/2 A/2 B  c/2B/2| "D" A3/2 G/2 A2|
+"G-" G3/2 A/2 B "D" d | "G-" B/2A/2 G2 z  |]
