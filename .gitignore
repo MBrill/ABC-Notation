@@ -31,3 +31,5 @@
 # winedt files
 **/*.prj
 **/*.bak
+# R
+**/.Rhistory
