@@ -7,7 +7,8 @@ Stücke haben sich mit der Zeit angesammelt. Dabei sind viele aus Notenheften
 entnommen und veärndert worden. Als aktiver Jazz-Pianist möchte ich wie
 gewohnt spielen und nicht an Weihnachten wieder nach so vielen schswarzen 
 Punkten spielen müssen. Mit ABC arbeite ich schon länger, bei den Jazz-Stücken
-findet man auch Sheets, die ich für meine Combo Just4Jazz geschrieben habe.
+findet man auch Sheets, die ich für die Combo [Just4Jazz](https://www.youtube.com/watch?v=d-NvaRtylFw) geschrieben habe, in der
+ich Keyboard spiele.
 
 - Um ABC-Dateien anzusehen benötigt man einen ASCII-Editor. Bei der
 Erstellung wurden GVim und Notepad++ eingesetzt.

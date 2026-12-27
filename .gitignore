@@ -26,6 +26,9 @@
 **/*.synctex
 **/*.ps
 
+# Kein HTML 
+**/*.html
+
 # vi is cool
 **/*~
 # winedt files
