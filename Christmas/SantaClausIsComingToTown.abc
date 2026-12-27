@@ -1,0 +1,18 @@
+X: 1
+T: Santa Claus is Comming to Town
+M: 4/4
+L: 1/8
+K: C
+V: 4 clef=treble
+C: Fred Coots, Haven Gillespie
+%%measurebox true
+%%setbarnb 1
+P: A
+G2[| "CMaj7" EF G2 "C7" G3 G| "FMaj7" AB c2 "F-7" c4 | "CMaj7" EF G2 "C7" G2 G2 | "FMaj7"AG F2 "F-7" F4 |
+"CMaj7" E2 G2 "A-7" C2 E2 | "D-7" DF-F4 "G7"B,2 | "CMaj7" C8- | [1 "CMaj7" C6 z2 :| [2 "CMaj7" C6 "C7" c2 |]
+P: B
+[|"G-7" d2 c2 "C7" =B2 c2 | "FMaj7" AA-A4 "D-7" c2 | "G-7" d2 c2 "C7" =B2 c2 | "FMaj7" A6 "D-7" d2 |
+"A-7" e2 d2 "D7" ^c2 d2 | "B-7b5" B B3 "E7" B2 Bc | "A-7"d2 c2 "D7" B2 A2 | "G" G2 z2 "G7" G3 F |]
+P: A
+G2[| "CMaj7" EF G2 "C7" G3 G| "FMaj7" AB c2 "F-7" c4 | "CMaj7" EF G2 "C7" G2 G2 | "FMaj7"AG F2 "F-7" F4 |
+"CMaj7" E2 G2 "A-7" C2 E2 | "D-7" DF-F4 "G7" d2 | "C6" c8- | "C6" c6 z2  |]

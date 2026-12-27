@@ -1,0 +1,19 @@
+X: 1
+T: I'll Be Home For Christmas
+M: 4/4
+L: 1/4
+K: C
+V: 4 clef=treble
+C: Walter Kent, Kim Gannon
+%%measurebox true
+%%setbarnb 1
+P:A
+[| "C6" c3 B | "Edim" d3c  | "D-7" G2 G2- | "G7" G4 |
+"E-7b5" A3 G | "A7alt" _B3 A | "D-7" D4- | "A7" D4 |
+"D-7" D3 E | "F-7" G3 "Bb7"F | "CMaj7" E3 "B/CMaj7"G | "A-7"c3 B |
+"D7sus" d2 d2 | "D7" B3 B | "G7sus" G4- |"G7" G4 |]
+P:B
+"C6" c3 B | "Edim" d3c  | "D-7" G2 G2- | "G7" G4 |
+"E-7b5" A3 G | "A7alt" _B3 A | "D-7" D4- | "A7" D4 |
+"FMaj7" d3 c | "F-Maj7" d3 c | "CMaj7" G4 | "A7" A3 A | 
+"D7" d2 "D79" e2 | "G7sus" c2 "G7" d2 | "C6" c4- | "C6" c4 ||
