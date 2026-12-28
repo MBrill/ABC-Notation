@@ -8,10 +8,10 @@ C: Mel Thorme, Robert Wells
 %%measurebox true
 %%setbarnb 1
 "A"[| "EbMaj7" E2 e2 "C-7/Ab" dcBA | "F-7" GG "Bb7" G6 | "EbMaj7" E2 c2 "Eb79" BAGF | "AbMaj7" E8 |
-"C-7" E2 E2 "C-Maj7" F2 EF | "A-7b5" (3 G2B2c2 "D7b9" d2c2 | "GMaj7" =B3 =B "Db7" _d=BBA | "GbMaj7" B4 "Bb9"BAGF|]
+"C-7" E2 E2 "C-Maj7" F2 EF | "A-7b5" (3 G2B2c2 "D7b9" d2c2 | "GMaj7" =B3 =B "Db7" _d=B_BA | "GbMaj7" B4 "Bb9"BAGF|]
 "A"[|"EbMaj7" E2 e2 "C-7/Ab" dcBA | "G-7" GG "C7b9" G6 | "E6b" E2  c2 "Eb79" BAGF | "AbMaj7" E8 |
 "C-7" E2E2 "C-Maj7" F2 EF | "A-7b5" (3 G2B2c2 "D7b9" d2 z c | "F-7" BE cB "Bb7"E2 F2 | "Eb6"E4-E "F7alt"EDE|
 "B"[|"Bb-7" _dd3-"Eb9"dcBA |"Bb-7"B4-"Eb9"BEDE|"Bb-7"_dcdc dc"Eb9"BA|"AbMaj7"B4 EG (3EDE |
 "Ab-7"=BB=BB "Db79"=BBA_G|"GbMaj7"A4-A _GAG | "C-7"FFFF "F9"(3F_G=G C2 |"F-7"F6 "Bb9"_G=G|]
-"A"[|"EbMaj7" E2 e2 "C-/Ab" dcBA | "F-7" GG "Bb7"G6 | "EbMaj7" E2  c2 "Eb79" BAGF |"AbMaj7" E6-E "Db9"D |
+"A"[|"EbMaj7" E2 e2 "C-/Ab" dcBA | "F-7" GG "Bb7"G6 | "EbMaj7" E2  c2 "Eb79" BAGF |"AbMaj7" E6-E "Dbb9"D |
 "C-7"E2 DE "C-Maj7"F2 EF |"A-7b5"(3GBc "D7alt"d2 (3dec |"F-7"B2E4"Bb7"F2|"Eb6"E8 |]

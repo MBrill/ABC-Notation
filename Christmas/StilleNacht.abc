@@ -1,0 +1,12 @@
+X: 1
+T: Stille Nacht
+M: 6/8
+L: 1/8
+K: C
+V: 4 clef=treble
+C: Franz Gruber
+%%measurebox true
+%%setbarnb 1
+[| "C"G3/2A/2G E3 | "C"G3/2A/2G E3 | "G" d2 d B3 | "C" c2 c G3 |
+"F" A2 A c3/2B/2A | "C" G3/2A/2G E3 | "F" A2 A c3/2B/2A | "C" G3/2A/2G E3 |
+"G" d2 d f3/2d/2B | "C" c3 e2 z | "C" c3/2G/2E "G" G3/2F/2D | "C" C3-C2 z |]
