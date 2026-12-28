@@ -1,0 +1,18 @@
+X: 1
+T: The Little Drummer Boy
+M: 4/4
+L: 1/8
+K: C
+V: 4 clef=treble
+C: Harry Simone, Henry Onorati, Katharine Davis
+%%measurebox true
+%%setbarnb 1
+[|: "CMaj7" C6 D2| "CMaj7" E4 E2 E2  | "CMaj7" FE F2 E4- | "CMaj7" E6 z2 |
+"CMaj7" z2 C2 C2 D2 | "CMaj7" E2 E2 E2 E2 | "CMaj7" FE F2 E4- | "CMaj7" E6 z2 |
+"G7" z2 D2 E2 F2 | "G7" G2 G2 G2 A2  | "G7" GF E2 D4- | "G7" D6 z2 |
+"G7" z2 D2 E2 F2 | "CMaj7" G2 G2 G2 A2 | "C7" _BA G2 "F6" F4 | "F6" AG F2 "CMaj7" E4 |
+"CMaj7" GF E2 "G" D4- | "G" D6 z2 | "CMaj7" C6 D2 | "CMaj7" E2 E2 E2 E2 |
+"CMaj7" FE F2 E4 - | "CMaj7" E6 z2  | "CMaj7" "G" DC D2 "CMaj7" C4- | "CMaj7" C4 z2 E2  |
+[1,2 "CMaj7" FE F2 E4 | "G" DC D2 "CMaj7" C4 :| [3 "CMaj7" FE F2 E4 | "G" DC D2 "CMaj7" C4-| "CMaj7" C6 z2 |]
+P: Ending
+[|"G" DC D2 "CMaj7" C4 | "G" DC D2 "CMaj7" C4 | "G" DC D2 "CMaj7" C4- | "CMaj7" C8- | "CMaj7" C6 z2 |]
