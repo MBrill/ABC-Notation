@@ -1,0 +1,18 @@
+X: 1
+T: Hallelujah
+M: 6/8
+L: 1/8
+K: C
+V: 4 clef=treble
+C: Leonard Cohen
+%%measurebox true
+%%setbarnb 1
+"V"G,[| "C" G G G-G2 G | "A-7" A A A-A2 E | "C" G G G-G2 G  | "A-7" A A A-A2 G |
+"F" A2 A AA A- | "G" A2 G G2 F | "C" G2 G-G3 | "G" z2z z2E/2 F/2
+"C" G2 G G-G2 G | "F" A2 A "G" B2-B/2 A/2| "A-7" c2 c-c2 c/2 c/2 | "F" c2 c d2 c |
+"G" d-d dd-d-d | "E-7" e2 e e2 d | "A-7" d2 c-c3 | "A-7" z2 z E2 G |]
+"Ch"[| "F" A3 A3- | "F" A2 z A2 G | "A-7" E3 E3- | "A-7" E2 z E2 G | "F" A3 A3- | "F" A2 z A2 G |
+[1-5"C" E3-E F E | "G" D3-D2 C | "C" C6 | "A-7" z2 z z2 G, :|
+[6 "F" A3 A3- | "F" A2 z A2 G | "A-7" E3 E3- | "A-7" E2 z E2 G | "F" A3 A3- | "F" A2 z A2 G |
+"C" E3-E2 D | "G" D3 z EG  | "F" A3 A3- | "F" A2 z A2 G |"A-7" E3 E3- |
+"A-7" E2 z E2 G | "F" A3 A3- | "F" A2 z A2 G | "C" E3-EFE |"G" D3-D2 C | "C" C6- | C3 z2 z |] 
